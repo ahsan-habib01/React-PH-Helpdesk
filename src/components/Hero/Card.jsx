@@ -29,7 +29,7 @@ const Card = ({ issue, data, setData }) => {
           src={issue.userImg}
           alt={issue.requestedBy}
           title={issue.requestedBy}
-          className="w-20 h-20 rounded-full"
+          className="w-20 h-20 rounded-full object-cover"
         />
         <h2 className="font-semibold text-lg">{issue.requestedBy}</h2>
 

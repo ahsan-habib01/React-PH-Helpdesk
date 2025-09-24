@@ -3,6 +3,7 @@ import Navbar from './components/Navbar/Navbar';
 import Footer from './components/Footer/Footer';
 import Hero from './components/Hero/Hero';
 import { Suspense } from 'react';
+import Loading from './components/Hero/Loading';
 
 const fetchIssues = async () => {
   const result = await fetch('/data.json');
@@ -17,7 +18,7 @@ function App() {
     <div>
       <Navbar></Navbar>
 
-      <Suspense fallback={<h1 className='text-center font-bold text-4xl py-16'>Data is Loading</h1> }>
+      <Suspense fallback={<Loading></Loading>} >
         <Hero fetchPromise={fetchPromise}></Hero>
       </Suspense>
 
