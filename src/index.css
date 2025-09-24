@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark, cupcake;
+}
+
+.box {
+  @apply rounded-md p-7 text-white h-64 flex flex-col justify-center items-center;
+}
+
+.toggle-btn {
+  @apply btn bg-purple-100 text-purple-500 text-lg cursor-pointer;
+}
